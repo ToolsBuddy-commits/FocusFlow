@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — FocusFlow</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --fg: #14171a;
+        --muted: #5b6470;
+        --accent: #5b5bd6;
+        --border: #e5e7eb;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1a1d21;
+          --fg: #ececec;
+          --muted: #9aa3ad;
+          --accent: #8b8df0;
+          --border: #2c3036;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 16px;
+        line-height: 1.7;
+        color: var(--fg);
+        background: var(--bg);
+      }
+      .wrap {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 48px 32px 80px;
+      }
+      a { color: var(--accent); }
+      h1 { font-size: 28px; margin: 0 0 4px; }
+      .updated { font-size: 14px; color: var(--muted); margin: 0 0 40px; }
+      h2 { font-size: 18px; margin: 40px 0 8px; }
+      p { margin: 0 0 16px; }
+      ul { margin: 0 0 16px; padding-left: 24px; }
+      li { margin-bottom: 6px; }
+      .highlight {
+        background: color-mix(in srgb, var(--accent) 10%, transparent);
+        border-left: 3px solid var(--accent);
+        padding: 16px 20px;
+        border-radius: 0 6px 6px 0;
+        margin: 0 0 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Privacy Policy</h1>
+      <p class="updated">FocusFlow by ToolsBuddy &mdash; Last updated May 2026</p>
+
+      <div class="highlight">
+        <strong>Short version:</strong> FocusFlow collects no data about you whatsoever.
+        Nothing is transmitted to any server &mdash; not by us, not by third parties embedded
+        in the extension, because there are none.
+      </div>
+
+      <h2>What we collect</h2>
+      <p>Nothing. The extension does not collect, transmit, or store any personal
+      information, browsing history, or usage data.</p>
+
+      <h2>What the extension stores</h2>
+      <p>FocusFlow stores your settings (which distraction surfaces to hide and your
+      channel whitelist) in your browser&rsquo;s built-in <code>chrome.storage.sync</code>
+      API. This data:</p>
+      <ul>
+        <li>Stays on your device (or syncs to your other devices via your own Google account
+            if you have Chrome Sync enabled &mdash; we have no access to it either way).</li>
+        <li>Is never sent to our servers because we have no servers.</li>
+        <li>Contains no personally identifiable information &mdash; only boolean toggles
+            and a list of YouTube channel handles you entered.</li>
+      </ul>
+      <p>Focus session state and daily streak counts are stored in
+      <code>chrome.storage.local</code>, which never leaves your device.</p>
+
+      <h2>Third-party services</h2>
+      <p>None. The extension ships no analytics library, no error reporting SDK,
+      no advertising tag, and no third-party script of any kind. Every byte of
+      JavaScript and CSS that runs in your browser ships inside the extension
+      package and is reviewable on the Chrome Web Store.</p>
+
+      <h2>Network requests</h2>
+      <p>FocusFlow makes zero network requests. There is no backend, no sync
+      endpoint, no telemetry endpoint, and no update endpoint beyond the
+      standard Chrome Web Store update mechanism operated by Google.</p>
+
+      <h2>Permissions</h2>
+      <p>The extension requests the following permissions:</p>
+      <ul>
+        <li><strong>storage</strong> &mdash; to save your settings across browser sessions.</li>
+        <li><strong>alarms</strong> &mdash; to end timed focus sessions when the timer expires,
+            even if the popup is closed.</li>
+        <li><strong>notifications</strong> &mdash; to show a completion notice when a focus
+            session ends.</li>
+        <li><strong>Host permission <code>*://*.youtube.com/*</code></strong> &mdash; to read
+            and modify the YouTube page DOM so distracting elements can be hidden.</li>
+      </ul>
+      <p>No other permissions are requested. We do not request access to your browsing
+      history, tabs, cookies, downloads, identity, or any other sensitive surface.</p>
+
+      <h2>Children</h2>
+      <p>FocusFlow does not knowingly collect any information from anyone. Because
+      it collects nothing, it is safe for users of all ages.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If we ever change our data practices (we do not anticipate doing so), we
+      will update this page and the &ldquo;Last updated&rdquo; date above. Continuing to
+      use the extension after a change constitutes acceptance of the new policy.</p>
+
+      <h2>Contact</h2>
+      <p>Questions? Email
+        <a href="mailto:thismeha.01@gmail.com">thismeha.01@gmail.com</a>.
+      </p>
+    </div>
+  </body>
+</html>
